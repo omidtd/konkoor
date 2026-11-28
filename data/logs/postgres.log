@@ -1,0 +1,112 @@
+2026-11-19 02:41:09.377 +0330 [39] LOG:  starting PostgreSQL 18.6 on x86_64-pc-linux-gnu, compiled by gcc (GCC) 16.2.1 20260810, 64-bit
+2026-11-19 02:41:09.377 +0330 [39] LOG:  listening on IPv4 address "127.0.0.1", port 5433
+2026-11-19 02:41:09.385 +0330 [39] LOG:  listening on Unix socket "/tmp/.s.PGSQL.5433"
+2026-11-19 02:41:09.404 +0330 [47] LOG:  database system was interrupted; last known up at 2026-11-19 02:40:27 +0330
+2026-11-19 02:41:09.855 +0330 [49] FATAL:  the database system is starting up
+2026-11-19 02:41:10.369 +0330 [57] FATAL:  the database system is starting up
+2026-11-19 02:41:10.551 +0330 [47] LOG:  database system was not properly shut down; automatic recovery in progress
+2026-11-19 02:41:10.564 +0330 [47] LOG:  redo starts at 0/2132CF0
+2026-11-19 02:41:10.564 +0330 [47] LOG:  invalid record length at 0/21337B8: expected at least 24, got 0
+2026-11-19 02:41:10.564 +0330 [47] LOG:  redo done at 0/2132CF0 system usage: CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s
+2026-11-19 02:41:10.581 +0330 [45] LOG:  checkpoint starting: end-of-recovery immediate wait
+2026-11-19 02:41:10.644 +0330 [45] LOG:  checkpoint complete: wrote 1 buffers (0.0%), wrote 3 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=0.015 s, sync=0.012 s, total=0.070 s; sync files=3, longest=0.007 s, average=0.004 s; distance=2 kB, estimate=2 kB; lsn=0/21337B8, redo lsn=0/21337B8
+2026-11-19 02:41:10.654 +0330 [39] LOG:  database system is ready to accept connections
+2026-11-19 02:41:34.962 +0330 [45] LOG:  checkpoint starting: immediate force wait
+2026-11-19 02:41:35.025 +0330 [45] LOG:  checkpoint complete: wrote 4 buffers (0.0%), wrote 2 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=0.018 s, sync=0.012 s, total=0.063 s; sync files=5, longest=0.007 s, average=0.003 s; distance=4824 kB, estimate=4824 kB; lsn=0/25E99A0, redo lsn=0/25E9948
+2026-11-19 02:45:43.612 +0330 [38] LOG:  starting PostgreSQL 18.6 on x86_64-pc-linux-gnu, compiled by gcc (GCC) 16.2.1 20260810, 64-bit
+2026-11-19 02:45:43.613 +0330 [38] LOG:  listening on IPv4 address "127.0.0.1", port 5433
+2026-11-19 02:45:43.621 +0330 [38] LOG:  listening on Unix socket "/tmp/.s.PGSQL.5433"
+2026-11-19 02:45:43.639 +0330 [44] LOG:  database system was interrupted; last known up at 2026-11-19 02:41:35 +0330
+2026-11-19 02:45:44.818 +0330 [44] LOG:  database system was not properly shut down; automatic recovery in progress
+2026-11-19 02:45:44.828 +0330 [44] LOG:  redo starts at 0/25E9948
+2026-11-19 02:45:44.829 +0330 [44] WARNING:  could not open directory "base/24576": No such file or directory
+2026-11-19 02:45:44.829 +0330 [44] CONTEXT:  WAL redo at 0/25E9A18 for Database/DROP: dir 1663/24576
+2026-11-19 02:45:44.829 +0330 [44] WARNING:  some useless files may be left behind in old database directory "base/24576"
+2026-11-19 02:45:44.829 +0330 [44] CONTEXT:  WAL redo at 0/25E9A18 for Database/DROP: dir 1663/24576
+2026-11-19 02:45:44.830 +0330 [44] LOG:  invalid record length at 0/25E9F58: expected at least 24, got 0
+2026-11-19 02:45:44.830 +0330 [44] LOG:  redo done at 0/25E9F20 system usage: CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s
+2026-11-19 02:45:44.848 +0330 [42] LOG:  checkpoint starting: end-of-recovery immediate wait
+2026-11-19 02:45:44.908 +0330 [42] LOG:  checkpoint complete: wrote 1 buffers (0.0%), wrote 3 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=0.017 s, sync=0.012 s, total=0.068 s; sync files=3, longest=0.007 s, average=0.004 s; distance=1 kB, estimate=1 kB; lsn=0/25E9F58, redo lsn=0/25E9F58
+2026-11-19 02:45:44.917 +0330 [38] LOG:  database system is ready to accept connections
+2026-11-19 02:46:15.553 +0330 [38] LOG:  starting PostgreSQL 18.6 on x86_64-pc-linux-gnu, compiled by gcc (GCC) 16.2.1 20260810, 64-bit
+2026-11-19 02:46:15.554 +0330 [38] LOG:  listening on IPv4 address "127.0.0.1", port 5433
+2026-11-19 02:46:15.562 +0330 [38] LOG:  listening on Unix socket "/tmp/.s.PGSQL.5433"
+2026-11-19 02:46:15.584 +0330 [44] LOG:  database system was interrupted; last known up at 2026-11-19 02:45:44 +0330
+2026-11-19 02:46:16.869 +0330 [44] LOG:  database system was not properly shut down; automatic recovery in progress
+2026-11-19 02:46:16.880 +0330 [44] LOG:  invalid record length at 0/25E9FD0: expected at least 24, got 0
+2026-11-19 02:46:16.880 +0330 [44] LOG:  redo is not required
+2026-11-19 02:46:16.897 +0330 [42] LOG:  checkpoint starting: end-of-recovery immediate wait
+2026-11-19 02:46:16.951 +0330 [42] LOG:  checkpoint complete: wrote 0 buffers (0.0%), wrote 3 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=0.016 s, sync=0.005 s, total=0.061 s; sync files=2, longest=0.003 s, average=0.003 s; distance=0 kB, estimate=0 kB; lsn=0/25E9FD0, redo lsn=0/25E9FD0
+2026-11-19 02:46:16.960 +0330 [38] LOG:  database system is ready to accept connections
+2026-11-19 02:47:06.145 +0330 [44] LOG:  starting PostgreSQL 18.6 on x86_64-pc-linux-gnu, compiled by gcc (GCC) 16.2.1 20260810, 64-bit
+2026-11-19 02:47:06.146 +0330 [44] LOG:  listening on IPv4 address "127.0.0.1", port 5433
+2026-11-19 02:47:06.154 +0330 [44] LOG:  listening on Unix socket "/tmp/.s.PGSQL.5433"
+2026-11-19 02:47:06.180 +0330 [50] LOG:  database system was interrupted; last known up at 2026-11-19 02:46:16 +0330
+2026-11-19 02:47:07.472 +0330 [50] LOG:  database system was not properly shut down; automatic recovery in progress
+2026-11-19 02:47:07.484 +0330 [50] LOG:  invalid record length at 0/25EA060: expected at least 24, got 0
+2026-11-19 02:47:07.484 +0330 [50] LOG:  redo is not required
+2026-11-19 02:47:07.508 +0330 [48] LOG:  checkpoint starting: end-of-recovery immediate wait
+2026-11-19 02:47:07.566 +0330 [48] LOG:  checkpoint complete: wrote 0 buffers (0.0%), wrote 3 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=0.017 s, sync=0.006 s, total=0.067 s; sync files=2, longest=0.003 s, average=0.003 s; distance=0 kB, estimate=0 kB; lsn=0/25EA060, redo lsn=0/25EA060
+2026-11-19 02:47:07.576 +0330 [44] LOG:  database system is ready to accept connections
+2026-11-19 02:49:39.601 +0330 [5870] LOG:  starting PostgreSQL 18.6 on x86_64-pc-linux-gnu, compiled by gcc (GCC) 16.2.1 20260810, 64-bit
+2026-11-19 02:49:39.601 +0330 [5870] LOG:  listening on IPv4 address "127.0.0.1", port 5433
+2026-11-19 02:49:39.609 +0330 [5870] LOG:  listening on Unix socket "/tmp/.s.PGSQL.5433"
+2026-11-19 02:49:39.631 +0330 [5876] LOG:  database system was interrupted; last known up at 2026-11-19 02:47:07 +0330
+2026-11-19 02:49:40.644 +0330 [5876] LOG:  database system was not properly shut down; automatic recovery in progress
+2026-11-19 02:49:40.654 +0330 [5876] LOG:  redo starts at 0/25EA0D8
+2026-11-19 02:49:40.654 +0330 [5876] LOG:  invalid record length at 0/25EA110: expected at least 24, got 0
+2026-11-19 02:49:40.654 +0330 [5876] LOG:  redo done at 0/25EA0D8 system usage: CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s
+2026-11-19 02:49:40.671 +0330 [5874] LOG:  checkpoint starting: end-of-recovery immediate wait
+2026-11-19 02:49:40.726 +0330 [5874] LOG:  checkpoint complete: wrote 0 buffers (0.0%), wrote 3 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=0.015 s, sync=0.006 s, total=0.062 s; sync files=2, longest=0.003 s, average=0.003 s; distance=0 kB, estimate=0 kB; lsn=0/25EA110, redo lsn=0/25EA110
+2026-11-19 02:49:40.735 +0330 [5870] LOG:  database system is ready to accept connections
+2026-11-19 02:50:48.827 +0330 [5870] LOG:  received fast shutdown request
+2026-11-19 02:50:48.838 +0330 [5870] LOG:  aborting any active transactions
+2026-11-19 02:50:48.839 +0330 [5870] LOG:  background worker "logical replication launcher" (PID 5881) exited with exit code 1
+2026-11-19 02:50:48.839 +0330 [5874] LOG:  shutting down
+2026-11-19 02:50:48.846 +0330 [5874] LOG:  checkpoint starting: shutdown immediate
+2026-11-19 02:50:48.879 +0330 [5874] LOG:  checkpoint complete: wrote 0 buffers (0.0%), wrote 0 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=0.001 s, sync=0.001 s, total=0.040 s; sync files=0, longest=0.000 s, average=0.000 s; distance=0 kB, estimate=0 kB; lsn=0/25EA1C0, redo lsn=0/25EA1C0
+2026-11-19 02:50:48.903 +0330 [5870] LOG:  database system is shut down
+2026-11-19 21:00:11.957 +0330 [5567] LOG:  starting PostgreSQL 18.6 on x86_64-pc-linux-gnu, compiled by gcc (GCC) 16.2.1 20260810, 64-bit
+2026-11-19 21:00:11.958 +0330 [5567] LOG:  listening on IPv4 address "127.0.0.1", port 5433
+2026-11-19 21:00:11.965 +0330 [5567] LOG:  listening on Unix socket "/tmp/.s.PGSQL.5433"
+2026-11-19 21:00:11.991 +0330 [5573] LOG:  database system was shut down at 2026-11-19 02:50:48 +0330
+2026-11-19 21:00:12.009 +0330 [5567] LOG:  database system is ready to accept connections
+2026-11-19 21:03:08.107 +0330 [5567] LOG:  received fast shutdown request
+2026-11-19 21:03:08.114 +0330 [5567] LOG:  aborting any active transactions
+2026-11-19 21:03:08.116 +0330 [5567] LOG:  background worker "logical replication launcher" (PID 5576) exited with exit code 1
+2026-11-19 21:03:08.117 +0330 [5571] LOG:  shutting down
+2026-11-19 21:03:08.121 +0330 [5571] LOG:  checkpoint starting: shutdown immediate
+2026-11-19 21:03:08.172 +0330 [5571] LOG:  checkpoint complete: wrote 0 buffers (0.0%), wrote 3 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=0.014 s, sync=0.006 s, total=0.056 s; sync files=2, longest=0.003 s, average=0.003 s; distance=0 kB, estimate=0 kB; lsn=0/25EA270, redo lsn=0/25EA270
+2026-11-19 21:03:08.197 +0330 [5567] LOG:  database system is shut down
+2026-11-20 13:59:39.934 +0330 [270735] LOG:  starting PostgreSQL 18.6 on x86_64-pc-linux-gnu, compiled by gcc (GCC) 16.2.1 20260810, 64-bit
+2026-11-20 13:59:39.934 +0330 [270735] LOG:  listening on IPv4 address "127.0.0.1", port 5433
+2026-11-20 13:59:39.942 +0330 [270735] LOG:  listening on Unix socket "/tmp/.s.PGSQL.5433"
+2026-11-20 13:59:39.963 +0330 [270741] LOG:  database system was shut down at 2026-11-19 21:03:08 +0330
+2026-11-20 13:59:39.977 +0330 [270735] LOG:  database system is ready to accept connections
+2026-11-20 14:04:40.060 +0330 [270739] LOG:  checkpoint starting: time
+2026-11-20 14:04:40.117 +0330 [270739] LOG:  checkpoint complete: wrote 0 buffers (0.0%), wrote 3 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=0.016 s, sync=0.005 s, total=0.058 s; sync files=2, longest=0.003 s, average=0.003 s; distance=0 kB, estimate=0 kB; lsn=0/25EA378, redo lsn=0/25EA320
+2026-11-20 14:06:20.595 +0330 [270735] LOG:  received fast shutdown request
+2026-11-20 14:06:20.601 +0330 [270735] LOG:  aborting any active transactions
+2026-11-20 14:06:20.602 +0330 [270735] LOG:  background worker "logical replication launcher" (PID 270744) exited with exit code 1
+2026-11-20 14:06:20.603 +0330 [270739] LOG:  shutting down
+2026-11-20 14:06:20.610 +0330 [270739] LOG:  checkpoint starting: shutdown immediate
+2026-11-20 14:06:20.639 +0330 [270739] LOG:  checkpoint complete: wrote 0 buffers (0.0%), wrote 0 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=0.001 s, sync=0.001 s, total=0.037 s; sync files=0, longest=0.000 s, average=0.000 s; distance=0 kB, estimate=0 kB; lsn=0/25EA428, redo lsn=0/25EA428
+2026-11-20 14:06:20.662 +0330 [270735] LOG:  database system is shut down
+2026-11-20 14:20:03.224 +0330 [36] LOG:  starting PostgreSQL 18.6 on x86_64-pc-linux-gnu, compiled by gcc (GCC) 16.2.1 20260810, 64-bit
+2026-11-20 14:20:03.225 +0330 [36] LOG:  listening on IPv4 address "127.0.0.1", port 5433
+2026-11-20 14:20:03.232 +0330 [36] LOG:  listening on Unix socket "/tmp/.s.PGSQL.5433"
+2026-11-20 14:20:03.252 +0330 [42] LOG:  database system was shut down at 2026-11-20 14:06:20 +0330
+2026-11-20 14:20:03.262 +0330 [36] LOG:  database system is ready to accept connections
+2026-11-20 15:48:06.537 +0330 [390291] LOG:  starting PostgreSQL 18.6 on x86_64-pc-linux-gnu, compiled by gcc (GCC) 16.2.1 20260810, 64-bit
+2026-11-20 15:48:06.537 +0330 [390291] LOG:  listening on IPv4 address "127.0.0.1", port 5433
+2026-11-20 15:48:06.544 +0330 [390291] LOG:  listening on Unix socket "/tmp/.s.PGSQL.5433"
+2026-11-20 15:48:06.562 +0330 [390297] LOG:  database system was interrupted; last known up at 2026-11-20 15:38:35 +0330
+2026-11-20 15:48:07.561 +0330 [390297] LOG:  database system was not properly shut down; automatic recovery in progress
+2026-11-20 15:48:07.570 +0330 [390297] LOG:  redo starts at 0/34D29C8
+2026-11-20 15:48:07.570 +0330 [390297] LOG:  invalid record length at 0/34D2AD0: expected at least 24, got 0
+2026-11-20 15:48:07.570 +0330 [390297] LOG:  redo done at 0/34D2A98 system usage: CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s
+2026-11-20 15:48:07.587 +0330 [390295] LOG:  checkpoint starting: end-of-recovery immediate wait
+2026-11-20 15:48:07.638 +0330 [390295] LOG:  checkpoint complete: wrote 0 buffers (0.0%), wrote 3 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=0.014 s, sync=0.006 s, total=0.058 s; sync files=2, longest=0.003 s, average=0.003 s; distance=0 kB, estimate=0 kB; lsn=0/34D2AD0, redo lsn=0/34D2AD0
+2026-11-20 15:48:07.646 +0330 [390291] LOG:  database system is ready to accept connections
+2026-11-20 15:49:00.860 +0330 [390291] LOG:  received immediate shutdown request
+2026-11-20 15:49:00.876 +0330 [390291] LOG:  database system is shut down

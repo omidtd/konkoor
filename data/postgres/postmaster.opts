@@ -1,0 +1,1 @@
+/usr/bin/postgres "-D" "/home/omid/persian_quiz_app/data/postgres" "-k" "/tmp" "-p" "5433" "-h" "127.0.0.1"

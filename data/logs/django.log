@@ -1,0 +1,14 @@
+Watching for file changes with StatReloader
+[20/Nov/2026 15:48:10] "GET /api/subjects/ HTTP/1.1" 200 301
+[20/Nov/2026 15:48:14] "GET /api/subjects/ HTTP/1.1" 200 301
+[20/Nov/2026 15:48:14] "GET /api/subjects/ HTTP/1.1" 200 301
+[20/Nov/2026 15:48:14] "GET /api/subjects/5/grades/ HTTP/1.1" 200 474
+[20/Nov/2026 15:48:20] "GET /api/subjects/5/grades/5/books/ HTTP/1.1" 200 766
+[20/Nov/2026 15:48:25] "GET /api/books/12/questions/?page=1&page_size=10 HTTP/1.1" 200 6379
+[20/Nov/2026 15:48:25] "GET /api/books/12/questions/?page=1&page_size=10 HTTP/1.1" 200 6379
+[20/Nov/2026 15:48:48] "GET /api/subjects/ HTTP/1.1" 200 301
+[20/Nov/2026 15:48:48] "GET /api/subjects/ HTTP/1.1" 200 301
+[20/Nov/2026 15:48:48] "GET /api/subjects/5/grades/ HTTP/1.1" 200 474
+[20/Nov/2026 15:48:49] "GET /api/subjects/5/grades/6/books/ HTTP/1.1" 200 770
+[20/Nov/2026 15:48:50] "GET /api/books/15/questions/?page=1&page_size=10 HTTP/1.1" 200 6689
+[20/Nov/2026 15:48:50] "GET /api/books/15/questions/?page=1&page_size=10 HTTP/1.1" 200 6689

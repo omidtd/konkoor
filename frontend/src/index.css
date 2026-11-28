@@ -1,0 +1,379 @@
+@font-face {
+  font-family: 'B Roya';
+  src: local('B Roya'),
+       local('BRoya'),
+       url('/fonts/BRoya.ttf') format('truetype');
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'B Roya';
+  src: local('B Roya Bold'),
+       local('BRoya Bold'),
+       local('BRoya-Bold'),
+       url('/fonts/BRoya-Bold.ttf') format('truetype');
+  font-weight: bold;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Vazirmatn';
+  src: local('Vazirmatn'),
+       url('/fonts/Vazirmatn-Regular.ttf') format('truetype');
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Vazirmatn';
+  src: local('Vazirmatn Bold'),
+       url('/fonts/Vazirmatn-Bold.ttf') format('truetype');
+  font-weight: bold;
+  font-style: normal;
+  font-display: swap;
+}
+
+:root {
+  --apple-bg: #F4F5F8;
+  --apple-card: #FFFFFF;
+  --apple-border: rgba(0, 0, 0, 0.08);
+  --apple-border-strong: rgba(0, 0, 0, 0.16);
+  --apple-blue: #0071E3;
+  --apple-blue-hover: #0077ED;
+  --apple-blue-soft: rgba(0, 113, 227, 0.08);
+  --apple-blue-text: #0056b3;
+  --apple-green: #28CD41;
+  --apple-green-soft: rgba(40, 205, 65, 0.10);
+  --apple-green-border: rgba(40, 205, 65, 0.45);
+  --apple-green-text: #198754;
+  --apple-red: #FF3B30;
+  --apple-red-soft: rgba(255, 59, 48, 0.10);
+  --apple-red-border: rgba(255, 59, 48, 0.45);
+  --apple-red-text: #D70015;
+  --apple-yellow: #FFCC00;
+  --apple-text-primary: #1D1D1F;
+  --apple-text-secondary: #5C5C60;
+  --apple-text-tertiary: #86868B;
+  --apple-shadow-subtle: 0 2px 8px rgba(0, 0, 0, 0.04);
+  --apple-shadow-card: 0 4px 20px rgba(0, 0, 0, 0.05), 0 1px 3px rgba(0, 0, 0, 0.02);
+  --apple-shadow-hover: 0 12px 32px rgba(0, 0, 0, 0.08), 0 3px 8px rgba(0, 0, 0, 0.04);
+  --apple-radius: 12px;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  font-family: 'B Roya', 'BRoya', 'Vazirmatn', -apple-system, BlinkMacSystemFont, Tahoma, sans-serif;
+  background-color: var(--apple-bg);
+  color: var(--apple-text-primary);
+  line-height: 1.85;
+  direction: rtl;
+  text-align: right;
+  min-height: 100vh;
+  overflow-x: hidden;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(0, 0, 0, 0.18);
+  border-radius: 999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(0, 0, 0, 0.32);
+}
+
+/* Glassmorphism Navigation */
+.mac-glass-nav {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background: rgba(255, 255, 255, 0.88);
+  backdrop-filter: saturate(180%) blur(16px);
+  -webkit-backdrop-filter: saturate(180%) blur(16px);
+  border-bottom: 1px solid var(--apple-border);
+  transition: all 0.25s ease;
+}
+
+/* Cards & Buttons */
+.mac-card {
+  background: var(--apple-card);
+  border-radius: var(--apple-radius);
+  border: 1px solid var(--apple-border);
+  box-shadow: var(--apple-shadow-card);
+  transition: transform 0.22s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.22s cubic-bezier(0.16, 1, 0.3, 1), border-color 0.22s ease;
+}
+
+.mac-btn-primary {
+  background: var(--apple-blue);
+  color: #FFFFFF;
+  border: none;
+  border-radius: 8px;
+  padding: 8px 18px;
+  font-family: inherit;
+  font-size: 14.5px;
+  font-weight: bold;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  transition: background 0.18s ease, transform 0.12s ease, box-shadow 0.18s ease;
+  box-shadow: 0 2px 6px rgba(0, 113, 227, 0.24);
+}
+
+.mac-btn-primary:hover {
+  background: var(--apple-blue-hover);
+  box-shadow: 0 4px 12px rgba(0, 113, 227, 0.32);
+}
+
+.mac-btn-primary:active {
+  transform: scale(0.98);
+}
+
+.mac-btn-secondary {
+  background: #FFFFFF;
+  color: var(--apple-text-primary);
+  border: 1px solid var(--apple-border);
+  border-radius: 8px;
+  padding: 8px 16px;
+  font-family: inherit;
+  font-size: 13.5px;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  transition: background 0.15s ease, border-color 0.15s ease, box-shadow 0.15s ease;
+  box-shadow: var(--apple-shadow-subtle);
+}
+
+.mac-btn-secondary:hover {
+  background: #F9FAFB;
+  border-color: rgba(0, 0, 0, 0.18);
+}
+
+/* ==========================================================================
+   KaTeX & mhchem Mathematical / Chemical Formula Typography
+   ========================================================================== */
+.math-inline {
+  display: inline-block;
+  direction: ltr;
+  unicode-bidi: isolate;
+  vertical-align: baseline;
+  margin: 0 3px;
+  line-height: normal;
+}
+
+.math-block {
+  display: block;
+  direction: ltr;
+  unicode-bidi: isolate;
+  text-align: center;
+  margin: 14px 0;
+  overflow-x: auto;
+  overflow-y: hidden;
+  padding: 6px 0;
+}
+
+.katex {
+  font-size: 1.06em;
+  text-rendering: auto;
+}
+
+.math-error {
+  color: #DC2626;
+  direction: ltr;
+  display: inline-block;
+  font-family: monospace;
+  font-size: 13px;
+}
+
+/* ==========================================================================
+   Responsive Side-by-Side Explanation Layout
+   ========================================================================== */
+@media (max-width: 860px) {
+  .book-question-split.is-answered {
+    grid-template-columns: 1fr !important;
+    gap: 18px !important;
+  }
+
+  .options-container.layout-row {
+    grid-template-columns: repeat(2, 1fr) !important;
+  }
+}
+
+@media (max-width: 580px) {
+  .options-container.layout-row,
+  .options-container.layout-grid {
+    grid-template-columns: 1fr !important;
+  }
+
+  .book-running-header {
+    padding: 12px 18px !important;
+  }
+
+  .book-questions-body {
+    padding: 0 16px !important;
+  }
+}
+
+/* Animations */
+@keyframes fadeInSlideUp {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-fade-in-up {
+  animation: fadeInSlideUp 0.3s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+@keyframes pulseSubtle {
+  0%, 100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.55;
+  }
+}
+
+.animate-pulse-subtle {
+  animation: pulseSubtle 1.8s infinite ease-in-out;
+}
+
+@keyframes spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.animate-spin {
+  animation: spin 1s linear infinite;
+}
+
+/* ==========================================================================
+   Print Stylesheet (@media print) — Authentic Iranian Konkoor Prep Book Page
+   ========================================================================== */
+@media print {
+  @page {
+    size: A4;
+    margin: 15mm 15mm 15mm 15mm;
+  }
+
+  body {
+    background: #FFFFFF !important;
+    color: #000000 !important;
+    font-size: 12pt;
+    line-height: 1.6;
+  }
+
+  /* Hide interactive UI bars, headers, buttons, score strips */
+  .no-print,
+  .mac-glass-nav,
+  footer,
+  button,
+  .test-top-bar {
+    display: none !important;
+  }
+
+  /* Container expands to full printable page */
+  .test-view-container,
+  main {
+    max-width: 100% !important;
+    padding: 0 !important;
+    margin: 0 !important;
+  }
+
+  .book-sheet-container {
+    box-shadow: none !important;
+    border: none !important;
+    max-width: 100% !important;
+    border-radius: 0 !important;
+  }
+
+  .book-running-header {
+    background: transparent !important;
+    border-bottom: 2pt solid #000000 !important;
+    padding: 8px 0 !important;
+    display: flex !important;
+    justify-content: space-between !important;
+  }
+
+  .book-header-center {
+    border: none !important;
+    background: transparent !important;
+    box-shadow: none !important;
+    color: #000000 !important;
+    font-size: 11pt !important;
+  }
+
+  .book-questions-body {
+    padding: 0 !important;
+  }
+
+  /* Each question page break avoidance */
+  .book-question-row {
+    page-break-inside: avoid !important;
+    break-inside: avoid !important;
+    border-bottom: 0.5pt solid #CCCCCC !important;
+    padding: 14pt 0 !important;
+  }
+
+  .book-question-text {
+    color: #000000 !important;
+    font-size: 11pt !important;
+  }
+
+  /* Options inside printed book */
+  .book-option-btn {
+    border: 0.5pt solid #DDDDDD !important;
+    background: transparent !important;
+    box-shadow: none !important;
+    color: #000000 !important;
+    font-size: 10.5pt !important;
+    padding: 6pt 10pt !important;
+  }
+
+  /* Side-by-side explanation on print */
+  .book-explanation-panel {
+    border: 0.5pt solid #BBBBBB !important;
+    border-right: 3pt solid #000000 !important;
+    background: #FAFAFA !important;
+    box-shadow: none !important;
+    page-break-inside: avoid !important;
+    break-inside: avoid !important;
+  }
+
+  .book-sheet-footer {
+    border-top: 1pt dashed #999999 !important;
+    margin-top: 15pt !important;
+    padding: 10pt 0 !important;
+  }
+}
